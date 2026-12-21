@@ -1,0 +1,10 @@
+{
+  "name": "stasio-transit-data",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remote KRL Jabodetabek station dataset & manifest published via GitHub Pages for the Stasio mobile app.",
+  "scripts": {
+    "sync": "node ./scripts/sync-stations.js --output=public/stations_v1.json --manifest=public/manifest.json",
+    "validate": "node ./scripts/validate-stations.mjs"
+  }
+}

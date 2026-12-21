@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "dataset_version": "2026.12.21-krl-osm",
+  "updated_at": "2026-12-21T10:20:39.416Z",
+  "sha256": "5c22b0078e9ca250d86f3d53d50dbaa8d855d2b568eb791ec84efaebdb59bf3d",
+  "station_count": 83,
+  "download_url": "https://mwhyus.github.io/stasio-transit-data/stations_v1.json"
+}

@@ -1,0 +1,147 @@
+name: Automated OpenStreetMap Sync & Deploy
+
+on:
+  schedule:
+    # Runs every Monday at 03:00 WIB (Sunday 20:00 UTC)
+    - cron: '0 20 * * 0'
+  workflow_dispatch:
+    inputs:
+      allow_station_removal:
+        description: 'Allow intentional station removal compared to current baseline'
+        required: false
+        default: 'false'
+        type: boolean
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  issues: write
+
+concurrency:
+  group: pages-deploy
+  cancel-in-progress: false
+
+jobs:
+  sync_validate_and_deploy:
+    name: Sync OSM, Validate & Deploy Pages
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Snapshot baseline dataset
+        run: cp public/stations_v1.json /tmp/baseline_stations.json
+
+      - name: Fetch latest KRL Jabodetabek stations from OpenStreetMap Overpass API
+        env:
+          PAGES_DOWNLOAD_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/stations_v1.json
+        run: |
+          node scripts/sync-stations.js \
+            --output=public/stations_v1.json \
+            --manifest=public/manifest.json \
+            --download-url="$PAGES_DOWNLOAD_URL" \
+            --timeout=45000
+
+      - name: Validate schema, bounds, checksum & anti-drop sanity against baseline
+        run: |
+          EXTRA_FLAGS=""
+          if [ "${{ inputs.allow_station_removal }}" = "true" ]; then
+            EXTRA_FLAGS="--allow-station-removal"
+          fi
+          node scripts/validate-stations.mjs --baseline=/tmp/baseline_stations.json $EXTRA_FLAGS
+
+      - name: Check whether route or station topology changed
+        id: diff_check
+        run: |
+          CHANGED=$(node -e '
+            const fs = require("node:fs");
+            const base = JSON.parse(fs.readFileSync("/tmp/baseline_stations.json", "utf8"));
+            const next = JSON.parse(fs.readFileSync("public/stations_v1.json", "utf8"));
+            const changed = JSON.stringify(base.routes) !== JSON.stringify(next.routes);
+            process.stdout.write(changed ? "true" : "false");
+          ')
+          echo "changed=$CHANGED" >> "$GITHUB_OUTPUT"
+          if [ "$CHANGED" = "false" ] && [ "${{ github.event_name }}" = "schedule" ]; then
+            git checkout -- public/stations_v1.json public/manifest.json
+            echo "No station or coordinate changes detected on scheduled run — skipping commit."
+          fi
+
+      - name: Commit updated dataset to main
+        if: steps.diff_check.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/stations_v1.json public/manifest.json
+          if ! git diff --cached --quiet; then
+            VERSION=$(node -p 'require("./public/manifest.json").dataset_version')
+            git commit -m "chore(data): automated OSM KRL station sync (${VERSION}) [skip ci]"
+            git push origin main
+          fi
+
+      - name: Configure GitHub Pages
+        if: steps.diff_check.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        uses: actions/configure-pages@v5
+
+      - name: Upload public/ artifact
+        if: steps.diff_check.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./public
+
+      - name: Deploy to GitHub Pages
+        if: steps.diff_check.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: Open or update GitHub Issue if sync or validation fails
+        if: failure()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const title = 'Automated OpenStreetMap Station Sync Failed';
+            const runUrl = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
+            const body = [
+              'The automated OpenStreetMap KRL station sync or schema/regression validation failed.',
+              '',
+              '- **Safety guarantee:** Existing published GitHub Pages data (`manifest.json` & `stations_v1.json`) was **not** overwritten.',
+              `- **Workflow run:** ${runUrl}`,
+              `- **Triggered by:** \`${context.eventName}\` at \`${new Date().toISOString()}\``,
+              '',
+              'Please inspect the workflow logs to check whether Overpass API mirrors timed out or an upstream OSM edit tripped the station-drop/coordinate sanity guard.'
+            ].join('\n');
+
+            const existing = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: 'open',
+              labels: 'osm-sync-failed',
+              per_page: 5,
+            });
+
+            if (existing.data.length > 0) {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: existing.data[0].number,
+                body,
+              });
+            } else {
+              await github.rest.issues.create({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                title,
+                body,
+                labels: ['osm-sync-failed'],
+              });
+            }

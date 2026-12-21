@@ -1,0 +1,1060 @@
+{
+  "schema_version": 1,
+  "dataset_version": "2026.12.21-krl-osm",
+  "updated_at": "2026-12-21T10:20:39.416Z",
+  "routes": [
+    {
+      "operator": "KRL_JABODETABEK",
+      "line_id": "RANGKASBITUNG_LINE",
+      "line_name": "Commuter Line Rangkasbitung (Green Line)",
+      "short_name": "Rangkasbitung Line",
+      "color_hex": "#00A859",
+      "route_variant": "DIRECT",
+      "variant_label": "Tanah Abang - Rangkasbitung",
+      "stations": [
+        {
+          "station_id": "THB",
+          "name": "Tanah Abang",
+          "sequence": 1,
+          "lat": -6.18569,
+          "lng": 106.81082,
+          "is_underground": false
+        },
+        {
+          "station_id": "PLM",
+          "name": "Palmerah",
+          "sequence": 2,
+          "lat": -6.20718,
+          "lng": 106.79739,
+          "is_underground": false
+        },
+        {
+          "station_id": "KBY",
+          "name": "Kebayoran",
+          "sequence": 3,
+          "lat": -6.23718,
+          "lng": 106.78254,
+          "is_underground": false
+        },
+        {
+          "station_id": "PDJ",
+          "name": "Pondok Ranji",
+          "sequence": 4,
+          "lat": -6.27704,
+          "lng": 106.74489,
+          "is_underground": false
+        },
+        {
+          "station_id": "JMU",
+          "name": "Jurangmangu",
+          "sequence": 5,
+          "lat": -6.28918,
+          "lng": 106.72926,
+          "is_underground": false
+        },
+        {
+          "station_id": "SDM",
+          "name": "Sudimara",
+          "sequence": 6,
+          "lat": -6.29664,
+          "lng": 106.71261,
+          "is_underground": false
+        },
+        {
+          "station_id": "RWB",
+          "name": "Rawa Buntu",
+          "sequence": 7,
+          "lat": -6.31495,
+          "lng": 106.67618,
+          "is_underground": false
+        },
+        {
+          "station_id": "SRP",
+          "name": "Serpong",
+          "sequence": 8,
+          "lat": -6.32024,
+          "lng": 106.66489,
+          "is_underground": false
+        },
+        {
+          "station_id": "CSK",
+          "name": "Cisauk",
+          "sequence": 9,
+          "lat": -6.32458,
+          "lng": 106.64136,
+          "is_underground": false
+        },
+        {
+          "station_id": "CCY",
+          "name": "Cicayur",
+          "sequence": 10,
+          "lat": -6.33248,
+          "lng": 106.61527,
+          "is_underground": false
+        },
+        {
+          "station_id": "PRP",
+          "name": "Parung Panjang",
+          "sequence": 11,
+          "lat": -6.34447,
+          "lng": 106.56918,
+          "is_underground": false
+        },
+        {
+          "station_id": "CJT",
+          "name": "Cilejit",
+          "sequence": 12,
+          "lat": -6.35372,
+          "lng": 106.51052,
+          "is_underground": false
+        },
+        {
+          "station_id": "DAR",
+          "name": "Daru",
+          "sequence": 13,
+          "lat": -6.34759,
+          "lng": 106.48011,
+          "is_underground": false
+        },
+        {
+          "station_id": "TEJ",
+          "name": "Tenjo",
+          "sequence": 14,
+          "lat": -6.33381,
+          "lng": 106.46221,
+          "is_underground": false
+        },
+        {
+          "station_id": "TGS",
+          "name": "Tigaraksa",
+          "sequence": 15,
+          "lat": -6.32752,
+          "lng": 106.43852,
+          "is_underground": false
+        },
+        {
+          "station_id": "CKY",
+          "name": "Cikoya",
+          "sequence": 16,
+          "lat": -6.32924,
+          "lng": 106.41289,
+          "is_underground": false
+        },
+        {
+          "station_id": "MJA",
+          "name": "Maja",
+          "sequence": 17,
+          "lat": -6.33291,
+          "lng": 106.39341,
+          "is_underground": false
+        },
+        {
+          "station_id": "CTR",
+          "name": "Citeras",
+          "sequence": 18,
+          "lat": -6.34265,
+          "lng": 106.33319,
+          "is_underground": false
+        },
+        {
+          "station_id": "RKB",
+          "name": "Rangkasbitung",
+          "sequence": 19,
+          "lat": -6.35224,
+          "lng": 106.25152,
+          "is_underground": false
+        }
+      ]
+    },
+    {
+      "operator": "KRL_JABODETABEK",
+      "line_id": "BOGOR_LINE",
+      "line_name": "Commuter Line Bogor (Red Line)",
+      "short_name": "Bogor Line",
+      "color_hex": "#E1251B",
+      "route_variant": "TO_BOGOR",
+      "variant_label": "Jakarta Kota - Bogor",
+      "stations": [
+        {
+          "station_id": "JAK",
+          "name": "Jakarta Kota",
+          "sequence": 1,
+          "lat": -6.13762,
+          "lng": 106.81462,
+          "is_underground": false
+        },
+        {
+          "station_id": "JYK",
+          "name": "Jayakarta",
+          "sequence": 2,
+          "lat": -6.14132,
+          "lng": 106.82307,
+          "is_underground": false
+        },
+        {
+          "station_id": "MGB",
+          "name": "Mangga Besar",
+          "sequence": 3,
+          "lat": -6.14987,
+          "lng": 106.82697,
+          "is_underground": false
+        },
+        {
+          "station_id": "SWB",
+          "name": "Sawah Besar",
+          "sequence": 4,
+          "lat": -6.16069,
+          "lng": 106.82765,
+          "is_underground": false
+        },
+        {
+          "station_id": "JUA",
+          "name": "Juanda",
+          "sequence": 5,
+          "lat": -6.16667,
+          "lng": 106.83044,
+          "is_underground": false
+        },
+        {
+          "station_id": "GDD",
+          "name": "Gondangdia",
+          "sequence": 6,
+          "lat": -6.18595,
+          "lng": 106.83258,
+          "is_underground": false
+        },
+        {
+          "station_id": "CKI",
+          "name": "Cikini",
+          "sequence": 7,
+          "lat": -6.19847,
+          "lng": 106.84125,
+          "is_underground": false
+        },
+        {
+          "station_id": "MRI",
+          "name": "Manggarai",
+          "sequence": 8,
+          "lat": -6.20989,
+          "lng": 106.85024,
+          "is_underground": false
+        },
+        {
+          "station_id": "TEB",
+          "name": "Tebet",
+          "sequence": 9,
+          "lat": -6.22607,
+          "lng": 106.85831,
+          "is_underground": false
+        },
+        {
+          "station_id": "CWG",
+          "name": "Cawang",
+          "sequence": 10,
+          "lat": -6.24259,
+          "lng": 106.85877,
+          "is_underground": false
+        },
+        {
+          "station_id": "DRN",
+          "name": "Duren Kalibata",
+          "sequence": 11,
+          "lat": -6.25537,
+          "lng": 106.85511,
+          "is_underground": false
+        },
+        {
+          "station_id": "PMB",
+          "name": "Pasar Minggu Baru",
+          "sequence": 12,
+          "lat": -6.26279,
+          "lng": 106.85182,
+          "is_underground": false
+        },
+        {
+          "station_id": "PSM",
+          "name": "Pasar Minggu",
+          "sequence": 13,
+          "lat": -6.28426,
+          "lng": 106.84478,
+          "is_underground": false
+        },
+        {
+          "station_id": "TNT",
+          "name": "Tanjung Barat",
+          "sequence": 14,
+          "lat": -6.30791,
+          "lng": 106.83884,
+          "is_underground": false
+        },
+        {
+          "station_id": "LNA",
+          "name": "Lenteng Agung",
+          "sequence": 15,
+          "lat": -6.33069,
+          "lng": 106.83497,
+          "is_underground": false
+        },
+        {
+          "station_id": "UPC",
+          "name": "Universitas Pancasila",
+          "sequence": 16,
+          "lat": -6.33915,
+          "lng": 106.83424,
+          "is_underground": false
+        },
+        {
+          "station_id": "UIN",
+          "name": "Universitas Indonesia",
+          "sequence": 17,
+          "lat": -6.36056,
+          "lng": 106.83179,
+          "is_underground": false
+        },
+        {
+          "station_id": "POC",
+          "name": "Pondok Cina",
+          "sequence": 18,
+          "lat": -6.36899,
+          "lng": 106.83219,
+          "is_underground": false
+        },
+        {
+          "station_id": "DPB",
+          "name": "Depok Baru",
+          "sequence": 19,
+          "lat": -6.39106,
+          "lng": 106.82173,
+          "is_underground": false
+        },
+        {
+          "station_id": "DPK",
+          "name": "Depok",
+          "sequence": 20,
+          "lat": -6.40493,
+          "lng": 106.81726,
+          "is_underground": false
+        },
+        {
+          "station_id": "CTA",
+          "name": "Citayam",
+          "sequence": 21,
+          "lat": -6.44878,
+          "lng": 106.80246,
+          "is_underground": false
+        },
+        {
+          "station_id": "BJD",
+          "name": "Bojong Gede",
+          "sequence": 22,
+          "lat": -6.49322,
+          "lng": 106.79492,
+          "is_underground": false
+        },
+        {
+          "station_id": "CLT",
+          "name": "Cilebut",
+          "sequence": 23,
+          "lat": -6.53049,
+          "lng": 106.80058,
+          "is_underground": false
+        },
+        {
+          "station_id": "BOO",
+          "name": "Bogor",
+          "sequence": 24,
+          "lat": -6.59457,
+          "lng": 106.79056,
+          "is_underground": false
+        }
+      ]
+    },
+    {
+      "operator": "KRL_JABODETABEK",
+      "line_id": "BOGOR_LINE",
+      "line_name": "Commuter Line Nambo (Red Line Branch)",
+      "short_name": "Bogor Line (Nambo)",
+      "color_hex": "#E1251B",
+      "route_variant": "NAMBO_BRANCH",
+      "variant_label": "Jakarta Kota - Nambo",
+      "stations": [
+        {
+          "station_id": "JAK",
+          "name": "Jakarta Kota",
+          "sequence": 1,
+          "lat": -6.13762,
+          "lng": 106.81462,
+          "is_underground": false
+        },
+        {
+          "station_id": "JYK",
+          "name": "Jayakarta",
+          "sequence": 2,
+          "lat": -6.14132,
+          "lng": 106.82307,
+          "is_underground": false
+        },
+        {
+          "station_id": "MGB",
+          "name": "Mangga Besar",
+          "sequence": 3,
+          "lat": -6.14987,
+          "lng": 106.82697,
+          "is_underground": false
+        },
+        {
+          "station_id": "SWB",
+          "name": "Sawah Besar",
+          "sequence": 4,
+          "lat": -6.16069,
+          "lng": 106.82765,
+          "is_underground": false
+        },
+        {
+          "station_id": "JUA",
+          "name": "Juanda",
+          "sequence": 5,
+          "lat": -6.16667,
+          "lng": 106.83044,
+          "is_underground": false
+        },
+        {
+          "station_id": "GDD",
+          "name": "Gondangdia",
+          "sequence": 6,
+          "lat": -6.18595,
+          "lng": 106.83258,
+          "is_underground": false
+        },
+        {
+          "station_id": "CKI",
+          "name": "Cikini",
+          "sequence": 7,
+          "lat": -6.19847,
+          "lng": 106.84125,
+          "is_underground": false
+        },
+        {
+          "station_id": "MRI",
+          "name": "Manggarai",
+          "sequence": 8,
+          "lat": -6.20989,
+          "lng": 106.85024,
+          "is_underground": false
+        },
+        {
+          "station_id": "TEB",
+          "name": "Tebet",
+          "sequence": 9,
+          "lat": -6.22607,
+          "lng": 106.85831,
+          "is_underground": false
+        },
+        {
+          "station_id": "CWG",
+          "name": "Cawang",
+          "sequence": 10,
+          "lat": -6.24259,
+          "lng": 106.85877,
+          "is_underground": false
+        },
+        {
+          "station_id": "DRN",
+          "name": "Duren Kalibata",
+          "sequence": 11,
+          "lat": -6.25537,
+          "lng": 106.85511,
+          "is_underground": false
+        },
+        {
+          "station_id": "PMB",
+          "name": "Pasar Minggu Baru",
+          "sequence": 12,
+          "lat": -6.26279,
+          "lng": 106.85182,
+          "is_underground": false
+        },
+        {
+          "station_id": "PSM",
+          "name": "Pasar Minggu",
+          "sequence": 13,
+          "lat": -6.28426,
+          "lng": 106.84478,
+          "is_underground": false
+        },
+        {
+          "station_id": "TNT",
+          "name": "Tanjung Barat",
+          "sequence": 14,
+          "lat": -6.30791,
+          "lng": 106.83884,
+          "is_underground": false
+        },
+        {
+          "station_id": "LNA",
+          "name": "Lenteng Agung",
+          "sequence": 15,
+          "lat": -6.33069,
+          "lng": 106.83497,
+          "is_underground": false
+        },
+        {
+          "station_id": "UPC",
+          "name": "Universitas Pancasila",
+          "sequence": 16,
+          "lat": -6.33915,
+          "lng": 106.83424,
+          "is_underground": false
+        },
+        {
+          "station_id": "UIN",
+          "name": "Universitas Indonesia",
+          "sequence": 17,
+          "lat": -6.36056,
+          "lng": 106.83179,
+          "is_underground": false
+        },
+        {
+          "station_id": "POC",
+          "name": "Pondok Cina",
+          "sequence": 18,
+          "lat": -6.36899,
+          "lng": 106.83219,
+          "is_underground": false
+        },
+        {
+          "station_id": "DPB",
+          "name": "Depok Baru",
+          "sequence": 19,
+          "lat": -6.39106,
+          "lng": 106.82173,
+          "is_underground": false
+        },
+        {
+          "station_id": "DPK",
+          "name": "Depok",
+          "sequence": 20,
+          "lat": -6.40493,
+          "lng": 106.81726,
+          "is_underground": false
+        },
+        {
+          "station_id": "CTA",
+          "name": "Citayam",
+          "sequence": 21,
+          "lat": -6.44878,
+          "lng": 106.80246,
+          "is_underground": false
+        },
+        {
+          "station_id": "PRJ",
+          "name": "Pondok Rajeg",
+          "sequence": 22,
+          "lat": -6.45815,
+          "lng": 106.82269,
+          "is_underground": false
+        },
+        {
+          "station_id": "CBN",
+          "name": "Cibinong",
+          "sequence": 23,
+          "lat": -6.46389,
+          "lng": 106.85432,
+          "is_underground": false
+        },
+        {
+          "station_id": "NMO",
+          "name": "Nambo",
+          "sequence": 24,
+          "lat": -6.46582,
+          "lng": 106.90683,
+          "is_underground": false
+        }
+      ]
+    },
+    {
+      "operator": "KRL_JABODETABEK",
+      "line_id": "CIKARANG_LINE",
+      "line_name": "Commuter Line Cikarang (Blue Line)",
+      "short_name": "Cikarang Line",
+      "color_hex": "#0072CE",
+      "route_variant": "VIA_MANGGARAI",
+      "variant_label": "Via Manggarai & Tanah Abang",
+      "stations": [
+        {
+          "station_id": "KPB",
+          "name": "Kampung Bandan",
+          "sequence": 1,
+          "lat": -6.13264,
+          "lng": 106.82841,
+          "is_underground": false
+        },
+        {
+          "station_id": "AGK",
+          "name": "Angke",
+          "sequence": 2,
+          "lat": -6.14492,
+          "lng": 106.80077,
+          "is_underground": false
+        },
+        {
+          "station_id": "DRI",
+          "name": "Duri",
+          "sequence": 3,
+          "lat": -6.15524,
+          "lng": 106.80134,
+          "is_underground": false
+        },
+        {
+          "station_id": "THB",
+          "name": "Tanah Abang",
+          "sequence": 4,
+          "lat": -6.18569,
+          "lng": 106.81082,
+          "is_underground": false
+        },
+        {
+          "station_id": "KAT",
+          "name": "Karet",
+          "sequence": 5,
+          "lat": -6.20079,
+          "lng": 106.81608,
+          "is_underground": false
+        },
+        {
+          "station_id": "SDB",
+          "name": "BNI City",
+          "sequence": 6,
+          "lat": -6.20192,
+          "lng": 106.81992,
+          "is_underground": false
+        },
+        {
+          "station_id": "SUD",
+          "name": "Sudirman",
+          "sequence": 7,
+          "lat": -6.20239,
+          "lng": 106.82342,
+          "is_underground": false
+        },
+        {
+          "station_id": "MRI",
+          "name": "Manggarai",
+          "sequence": 8,
+          "lat": -6.20989,
+          "lng": 106.85024,
+          "is_underground": false
+        },
+        {
+          "station_id": "MTR",
+          "name": "Matraman",
+          "sequence": 9,
+          "lat": -6.21258,
+          "lng": 106.85962,
+          "is_underground": false
+        },
+        {
+          "station_id": "JNG",
+          "name": "Jatinegara",
+          "sequence": 10,
+          "lat": -6.21514,
+          "lng": 106.87027,
+          "is_underground": false
+        },
+        {
+          "station_id": "KLD",
+          "name": "Klender",
+          "sequence": 11,
+          "lat": -6.21331,
+          "lng": 106.89958,
+          "is_underground": false
+        },
+        {
+          "station_id": "BUA",
+          "name": "Buaran",
+          "sequence": 12,
+          "lat": -6.21562,
+          "lng": 106.92318,
+          "is_underground": false
+        },
+        {
+          "station_id": "KLB",
+          "name": "Klender Baru",
+          "sequence": 13,
+          "lat": -6.21738,
+          "lng": 106.94012,
+          "is_underground": false
+        },
+        {
+          "station_id": "CUK",
+          "name": "Cakung",
+          "sequence": 14,
+          "lat": -6.21931,
+          "lng": 106.95241,
+          "is_underground": false
+        },
+        {
+          "station_id": "KRI",
+          "name": "Kranji",
+          "sequence": 15,
+          "lat": -6.22439,
+          "lng": 106.97942,
+          "is_underground": false
+        },
+        {
+          "station_id": "BKS",
+          "name": "Bekasi",
+          "sequence": 16,
+          "lat": -6.23618,
+          "lng": 106.99949,
+          "is_underground": false
+        },
+        {
+          "station_id": "BKT",
+          "name": "Bekasi Timur",
+          "sequence": 17,
+          "lat": -6.24712,
+          "lng": 107.01918,
+          "is_underground": false
+        },
+        {
+          "station_id": "TBN",
+          "name": "Tambun",
+          "sequence": 18,
+          "lat": -6.25911,
+          "lng": 107.05519,
+          "is_underground": false
+        },
+        {
+          "station_id": "CIT",
+          "name": "Cibitung",
+          "sequence": 19,
+          "lat": -6.26259,
+          "lng": 107.08448,
+          "is_underground": false
+        },
+        {
+          "station_id": "MTM",
+          "name": "Metland Telaga Murni",
+          "sequence": 20,
+          "lat": -6.26528,
+          "lng": 107.11019,
+          "is_underground": false
+        },
+        {
+          "station_id": "CKR",
+          "name": "Cikarang",
+          "sequence": 21,
+          "lat": -6.25548,
+          "lng": 107.14532,
+          "is_underground": false
+        }
+      ]
+    },
+    {
+      "operator": "KRL_JABODETABEK",
+      "line_id": "CIKARANG_LINE",
+      "line_name": "Commuter Line Cikarang (Blue Line)",
+      "short_name": "Cikarang Line",
+      "color_hex": "#0072CE",
+      "route_variant": "VIA_PASAR_SENEN",
+      "variant_label": "Via Pasar Senen",
+      "stations": [
+        {
+          "station_id": "KPB",
+          "name": "Kampung Bandan",
+          "sequence": 1,
+          "lat": -6.13264,
+          "lng": 106.82841,
+          "is_underground": false
+        },
+        {
+          "station_id": "RJW",
+          "name": "Rajawali",
+          "sequence": 2,
+          "lat": -6.14512,
+          "lng": 106.83672,
+          "is_underground": false
+        },
+        {
+          "station_id": "KMO",
+          "name": "Kemayoran",
+          "sequence": 3,
+          "lat": -6.16171,
+          "lng": 106.84145,
+          "is_underground": false
+        },
+        {
+          "station_id": "PSE",
+          "name": "Pasar Senen",
+          "sequence": 4,
+          "lat": -6.17469,
+          "lng": 106.84448,
+          "is_underground": false
+        },
+        {
+          "station_id": "GST",
+          "name": "Gang Sentiong",
+          "sequence": 5,
+          "lat": -6.18621,
+          "lng": 106.85081,
+          "is_underground": false
+        },
+        {
+          "station_id": "KMT",
+          "name": "Kramat",
+          "sequence": 6,
+          "lat": -6.19364,
+          "lng": 106.85651,
+          "is_underground": false
+        },
+        {
+          "station_id": "POK",
+          "name": "Pondok Jati",
+          "sequence": 7,
+          "lat": -6.20874,
+          "lng": 106.86232,
+          "is_underground": false
+        },
+        {
+          "station_id": "JNG",
+          "name": "Jatinegara",
+          "sequence": 8,
+          "lat": -6.21514,
+          "lng": 106.87027,
+          "is_underground": false
+        },
+        {
+          "station_id": "KLD",
+          "name": "Klender",
+          "sequence": 9,
+          "lat": -6.21331,
+          "lng": 106.89958,
+          "is_underground": false
+        },
+        {
+          "station_id": "BUA",
+          "name": "Buaran",
+          "sequence": 10,
+          "lat": -6.21562,
+          "lng": 106.92318,
+          "is_underground": false
+        },
+        {
+          "station_id": "KLB",
+          "name": "Klender Baru",
+          "sequence": 11,
+          "lat": -6.21738,
+          "lng": 106.94012,
+          "is_underground": false
+        },
+        {
+          "station_id": "CUK",
+          "name": "Cakung",
+          "sequence": 12,
+          "lat": -6.21931,
+          "lng": 106.95241,
+          "is_underground": false
+        },
+        {
+          "station_id": "KRI",
+          "name": "Kranji",
+          "sequence": 13,
+          "lat": -6.22439,
+          "lng": 106.97942,
+          "is_underground": false
+        },
+        {
+          "station_id": "BKS",
+          "name": "Bekasi",
+          "sequence": 14,
+          "lat": -6.23618,
+          "lng": 106.99949,
+          "is_underground": false
+        },
+        {
+          "station_id": "BKT",
+          "name": "Bekasi Timur",
+          "sequence": 15,
+          "lat": -6.24712,
+          "lng": 107.01918,
+          "is_underground": false
+        },
+        {
+          "station_id": "TBN",
+          "name": "Tambun",
+          "sequence": 16,
+          "lat": -6.25911,
+          "lng": 107.05519,
+          "is_underground": false
+        },
+        {
+          "station_id": "CIT",
+          "name": "Cibitung",
+          "sequence": 17,
+          "lat": -6.26259,
+          "lng": 107.08448,
+          "is_underground": false
+        },
+        {
+          "station_id": "MTM",
+          "name": "Metland Telaga Murni",
+          "sequence": 18,
+          "lat": -6.26528,
+          "lng": 107.11019,
+          "is_underground": false
+        },
+        {
+          "station_id": "CKR",
+          "name": "Cikarang",
+          "sequence": 19,
+          "lat": -6.25548,
+          "lng": 107.14532,
+          "is_underground": false
+        }
+      ]
+    },
+    {
+      "operator": "KRL_JABODETABEK",
+      "line_id": "TANGERANG_LINE",
+      "line_name": "Commuter Line Tangerang (Brown Line)",
+      "short_name": "Tangerang Line",
+      "color_hex": "#8B5A2B",
+      "route_variant": "DIRECT",
+      "variant_label": "Duri - Tangerang",
+      "stations": [
+        {
+          "station_id": "DRI",
+          "name": "Duri",
+          "sequence": 1,
+          "lat": -6.15524,
+          "lng": 106.80134,
+          "is_underground": false
+        },
+        {
+          "station_id": "GGL",
+          "name": "Grogol",
+          "sequence": 2,
+          "lat": -6.16194,
+          "lng": 106.78891,
+          "is_underground": false
+        },
+        {
+          "station_id": "PSG",
+          "name": "Pesing",
+          "sequence": 3,
+          "lat": -6.16128,
+          "lng": 106.77179,
+          "is_underground": false
+        },
+        {
+          "station_id": "TKO",
+          "name": "Taman Kota",
+          "sequence": 4,
+          "lat": -6.15583,
+          "lng": 106.75542,
+          "is_underground": false
+        },
+        {
+          "station_id": "BOI",
+          "name": "Bojong Indah",
+          "sequence": 5,
+          "lat": -6.15972,
+          "lng": 106.73647,
+          "is_underground": false
+        },
+        {
+          "station_id": "RBY",
+          "name": "Rawa Buaya",
+          "sequence": 6,
+          "lat": -6.16592,
+          "lng": 106.72356,
+          "is_underground": false
+        },
+        {
+          "station_id": "KDS",
+          "name": "Kalideres",
+          "sequence": 7,
+          "lat": -6.16611,
+          "lng": 106.70352,
+          "is_underground": false
+        },
+        {
+          "station_id": "PRS",
+          "name": "Poris",
+          "sequence": 8,
+          "lat": -6.17148,
+          "lng": 106.68052,
+          "is_underground": false
+        },
+        {
+          "station_id": "BPR",
+          "name": "Batu Ceper",
+          "sequence": 9,
+          "lat": -6.17228,
+          "lng": 106.66509,
+          "is_underground": false
+        },
+        {
+          "station_id": "TTI",
+          "name": "Tanah Tinggi",
+          "sequence": 10,
+          "lat": -6.17492,
+          "lng": 106.64628,
+          "is_underground": false
+        },
+        {
+          "station_id": "TNG",
+          "name": "Tangerang",
+          "sequence": 11,
+          "lat": -6.17684,
+          "lng": 106.63195,
+          "is_underground": false
+        }
+      ]
+    },
+    {
+      "operator": "KRL_JABODETABEK",
+      "line_id": "TANJUNG_PRIOK_LINE",
+      "line_name": "Commuter Line Tanjung Priok (Pink Line)",
+      "short_name": "Tanjung Priok Line",
+      "color_hex": "#E83E8C",
+      "route_variant": "DIRECT",
+      "variant_label": "Jakarta Kota - Tanjung Priok",
+      "stations": [
+        {
+          "station_id": "JAK",
+          "name": "Jakarta Kota",
+          "sequence": 1,
+          "lat": -6.13762,
+          "lng": 106.81462,
+          "is_underground": false
+        },
+        {
+          "station_id": "KPB",
+          "name": "Kampung Bandan",
+          "sequence": 2,
+          "lat": -6.13264,
+          "lng": 106.82841,
+          "is_underground": false
+        },
+        {
+          "station_id": "ANC",
+          "name": "Ancol",
+          "sequence": 3,
+          "lat": -6.12789,
+          "lng": 106.84491,
+          "is_underground": false
+        },
+        {
+          "station_id": "TPK",
+          "name": "Tanjung Priok",
+          "sequence": 4,
+          "lat": -6.11079,
+          "lng": 106.88142,
+          "is_underground": false
+        }
+      ]
+    }
+  ]
+}
